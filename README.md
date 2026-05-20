@@ -74,9 +74,3 @@ pip install -r requirements.txt
 python main.py
 ```
 
-## Segurança e GitHub
-
-- O projeto agora ignora segredos com `.gitignore` na raiz.
-- Nunca versionar arquivos `.env` reais.
-- Use apenas os arquivos `.env.example` como template.
-- Se alguma chave já foi exposta anteriormente, gere uma nova chave no provedor e revogue a antiga.
